@@ -1,0 +1,25 @@
+node_modules
+.next
+out
+
+# Environment & secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime state, personal companion memories, and generated audio
+data/openmuse-state.json
+data/workspace/*.md
+data/podcasts/*.mp3
+
+# Logs, pidfiles & build artifacts
+*.log
+*.pid
+.openmuse-server.pid
+.openmuse-server.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
